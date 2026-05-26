@@ -19,7 +19,7 @@ This tool is useful for dependency auditing, troubleshooting version conflicts, 
 
 ## Requirements
 
--   .NET 8.0 SDK and Runtime.
+-   .NET 10.0 SDK and Runtime.
 
 ## Usage
 

@@ -1,0 +1,87 @@
+# Dependency directories
+bin/
+obj/
+
+# Visual Studio 2015+
+.vs/
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[Aa]rm64/
+[Aa]rm/
+[Xx]64/
+[Xx]86/
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+
+# Packages
+*.nupkg
+*.snupkg
+*.dll
+*.exe
+*.pdb
+*.psmd1
+*.psess
+*.vsp
+*.vspx
+*.vsps
+*.dSYM/ # MacOS debug files
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+
+# Unit test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Resharper
+*.resharper
+
+# NCrunch
+_NCrunch_*
+.ncproj
+
+# StyleCop
+StyleCopReport.xml
+
+# Others
+*.DotSettings
+*.csproj.user
+*.dbmdl
+*.jfm
+*.lproj
+*.log
+*.mdf
+*.mno
+*.orig
+*.pyc
+*.scc
+*.sqlproj.user
+*.vsix
+*.vsixmanifest
+*.vssscc
+*.vssue
+*.wsdl
+*.xaml.g.cs
+*.xaml.g.vb
+*.xproj.user
+
+# Mac
+.DS_Store
+
+# Workaround for https://github.com/dotnet/sdk/issues/10630
+.gitattributes
